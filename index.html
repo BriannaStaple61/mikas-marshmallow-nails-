@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8b8d1"><title>Mika's Marshmallow Nails ♡</title>
+  <link rel="stylesheet" href="styles.css"><script src="intro.js" defer></script><script src="script.js" defer></script><script src="booking.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <section id="intro" class="intro" aria-labelledby="intro-title">
+    <div class="window intro-window"><div class="titlebar"><span>♡ mika.exe</span><span aria-hidden="true">─ □ ×</span></div>
+      <div class="intro-content"><img class="mascot" id="mascot" src="assets/characters/mika-welcome.png" alt=""><div class="intro-copy">
+        <p class="eyebrow">WELCOME TO THE PINK SIDE ✦</p><h1 id="intro-title">Hey, marshmallow!</h1>
+        <p id="intro-message">A little glam is loading. Are you 18 years of age or older?</p>
+        <div id="age-actions" class="actions"><button id="yes" class="button">Yes, I'm 18+ ♡</button><button id="no" class="button secondary">No, I'm under 18</button></div>
+        <div id="progress-area" hidden><div class="progress" role="progressbar" aria-label="Loading website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div><p class="tiny" id="progress-text">LOADING YOUR GLAM EXPERIENCE... 0%</p></div>
+        <p id="countdown" role="status" aria-live="polite"></p>
+      </div></div>
+    </div><p class="intro-footer">✧ made for the girls who love a little extra ✧</p>
+  </section>
+  <div id="site" hidden>
+    <div class="announcement">♡ A LITTLE BIT OF GLAM, A WHOLE LOT OF YOU ♡</div>
+    <header class="header"><a class="brand" href="#top"><img class="brand-logo" src="assets/logo.png" alt="Mika’s Marshmallow Nails"></a><nav aria-label="Main navigation"><a href="#gallery">The gallery</a><a href="#services">Services</a><a href="#policies">The details</a><a class="nav-book" href="#book">Book a set ↗</a></nav></header>
+    <main id="main"><section class="hero" id="top"><div class="hero-copy"><p class="eyebrow">YOUR NAIL ERA STARTS HERE ✦</p><h1>Pretty nails.<br><em>Sweet energy.</em></h1><p>Welcome to Mika's little corner of the internet, where your next favorite set is waiting to happen.</p><div class="actions"><a class="button" href="#book">Let's book, babe ♡</a><a class="text-link" href="#gallery">Explore the gallery ↗</a></div><div class="hero-note"><span>✿</span> MADE WITH LOVE & A LITTLE SPARKLE</div></div><div class="hero-art" aria-label="Decorative pink nail studio illustration"><div class="art-sparkle s1">✦</div><div class="art-sparkle s2">✧</div><div class="art-card"><span class="art-bow">🎀</span><span class="art-script">hello,<br>gorgeous!</span><span class="art-small">MIKA'S MARSHMALLOW NAILS</span></div><div class="art-sticker">100%<br>cute ♡</div></div></section>
+    <div class="marquee" aria-hidden="true">♡ FRESH SET ENERGY &nbsp; ✦ &nbsp; SWEET LIKE MARSHMALLOW &nbsp; ✦ &nbsp; YOUR NAILS, YOUR RULES &nbsp; ♡</div>
+    <section class="section gallery-section" id="gallery"><div class="section-heading"><div><p class="eyebrow">THE INSPO FILES / 001</p><h2>Sets worth <em>staring at.</em></h2></div><p>A little peek at the looks we love ♡</p></div><div class="gallery-grid" id="gallery-grid"></div><p class="note">Please confirm permission to publish these photographs before launching the site.</p></section>
+    <section class="section services-section" id="services"><div class="section-heading"><div><p class="eyebrow">THE MENU / 002</p><h2>Find your <em>favorite set.</em></h2></div><p>Good nails, good mood, good day.</p></div><div class="service-list" id="service-list"></div></section>
+    <section class="section details" id="policies"><div><p class="eyebrow">THE LITTLE DETAILS / 003</p><h2>Know before<br><em>you glow.</em></h2><p>Everything you need for a smooth appointment, all in one sweet spot.</p><div class="hours"><span>✿</span><div><strong>Studio hours · Eastern Time</strong><br>Monday–Friday: 10 AM–10 PM<br>Saturday–Sunday: 11 AM–2 PM</div></div></div><div class="policy-list"><article><span>01</span><div><h3>Payment, please ♡</h3><p>A deposit of half the service price will be due online when booking. The remaining balance is due in person via cash, Zelle, Cash App, or Venmo. Online payments are not yet available in this prototype.</p></div></article><article><span>02</span><div><h3>Running late?</h3><p>There's a 20-minute grace period and a $5 late fee.</p></div></article><article><span>03</span><div><h3>A little heads up</h3><p>Appointments are for guests who are 18 or older. No-show and cancellation terms will be added once confirmed.</p></div></article></div></section>
+    <section class="section booking" id="book"><div class="booking-copy"><p class="eyebrow">YOUR NEXT SET / 004</p><h2>Let's make<br><em>nail magic.</em></h2><p>Dream up your next look right here. This form is a classroom prototype and does not reserve an appointment or send information to Mika.</p><p class="booking-badge">✦ PROTOTYPE MODE · NO REAL BOOKINGS</p></div><form id="booking-form" class="booking-form"><h3>Plan your dream set ♡</h3><p>Enter sample details to preview the booking experience.</p><label for="name">Your name</label><input id="name" name="name" required maxlength="80" placeholder="e.g. Taylor"><label for="service">Service</label><select id="service" name="service" required><option value="">Select a service</option></select><div class="form-row"><div><label for="date">Preferred date</label><input id="date" name="date" type="date" required></div><div><label for="time">Preferred time (Eastern)</label><input id="time" name="time" type="time" required></div></div><label for="notes">Your nail vision <span>(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="500" placeholder="Tell us about your dream set..."></textarea><button class="button" type="submit">Preview my request ♡</button><p id="booking-result" class="result" role="status" aria-live="polite"></p></form></section></main>
+    <footer><a class="brand" href="#top"><img class="brand-logo" src="assets/logo.png" alt="Mika’s Marshmallow Nails"></a><p>Made with ♡ and a little extra sparkle.</p><a href="#top">BACK TO TOP ↑</a><small>Prototype for CMP 343 · 18+ self-reported entry</small></footer>
+  </div>
+</body></html>
